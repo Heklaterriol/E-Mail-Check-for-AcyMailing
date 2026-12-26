@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="component" method="upgrade">
+  <name>com_echfam</name><version>1.0.0</version><creationDate>2026-12-27</creationDate><author>Hekla Terriol</author>
+  <license>GPL-2.0-or-later</license><description>COM_ECHFAM_DESC</description>
+  <namespace path="src">Heklaterriol\Component\Echfam</namespace>
+  <scriptfile>script.php</scriptfile>
+  <install><sql><file driver="mysql" charset="utf8">sql/install.sql</file></sql></install>
+  <uninstall><sql><file driver="mysql" charset="utf8">sql/uninstall.sql</file></sql></uninstall>
+  <media destination="com_echfam" folder="media"><folder>js</folder></media>
+  <administration>
+    <menu img="class:envelope">COM_ECHFAM</menu>
+    <files folder="admin">
+      <filename>access.xml</filename><filename>config.xml</filename>
+      <folder>addon</folder><folder>data</folder><folder>language</folder><folder>services</folder><folder>sql</folder><folder>src</folder><folder>tmpl</folder>
+    </files>
+  </administration>
+</extension>

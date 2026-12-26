@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?><config>
+<fieldset name="rules_set" label="COM_ECHFAM_RULES">
+<field name="threshold" type="number" min="1" max="100" default="40" label="COM_ECHFAM_THRESHOLD"/>
+<field name="safe" type="textarea" rows="4" filter="string" label="COM_ECHFAM_EXCEPTIONS"/>
+<field name="blocked" type="textarea" rows="4" filter="string" label="COM_ECHFAM_BLOCKED"/>
+<field name="disposable" type="textarea" rows="4" filter="string" label="COM_ECHFAM_DISPOSABLE"/>
+<field name="namewords" type="textarea" rows="4" filter="string" label="COM_ECHFAM_NAMEWORDS"/>
+<field name="namemax" type="number" min="0" default="0" label="COM_ECHFAM_NAMEMAX"/></fieldset>
+<fieldset name="protect" label="COM_ECHFAM_PROTECT">
+<field name="check_acym" type="radio" layout="joomla.form.field.radio.switcher" default="0" label="COM_ECHFAM_CHECK_ACYM"><option value="0">JNO</option><option value="1">JYES</option></field>
+<field name="check_joomla" type="radio" layout="joomla.form.field.radio.switcher" default="0" label="COM_ECHFAM_CHECK_JOOMLA"><option value="0">JNO</option><option value="1">JYES</option></field>
+<field name="notify" type="radio" layout="joomla.form.field.radio.switcher" default="0" label="COM_ECHFAM_NOTIFY"><option value="0">JNO</option><option value="1">JYES</option></field>
+<field name="logdays" type="number" min="1" default="90" label="COM_ECHFAM_LOGDAYS"/></fieldset>
+<fieldset name="permissions" label="JCONFIG_PERMISSIONS_LABEL"><field name="rules" type="rules" filter="rules" component="com_echfam" section="component" label="JCONFIG_PERMISSIONS_LABEL"/></fieldset></config>

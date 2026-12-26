@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS `#__echfam_results` (`user_id` int unsigned NOT NULL, `email` varchar(255) NOT NULL, `score` int NOT NULL, `reasons` text NOT NULL, PRIMARY KEY (`user_id`)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+CREATE TABLE IF NOT EXISTS `#__echfam_whitelist` (`user_id` int unsigned NOT NULL, `email` varchar(255) NOT NULL, `marked_by` int unsigned NOT NULL, `marked_at` datetime NOT NULL, PRIMARY KEY (`user_id`)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+CREATE TABLE IF NOT EXISTS `#__echfam_log` (`id` int unsigned NOT NULL AUTO_INCREMENT, `created` datetime NOT NULL, `action` varchar(20) NOT NULL, `email` varchar(255) NOT NULL, `reasons` text NOT NULL, `user_id` int unsigned NOT NULL DEFAULT 0, PRIMARY KEY (`id`), KEY (`created`)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+CREATE TABLE IF NOT EXISTS `#__echfam_dns` (`domain` varchar(190) NOT NULL, `ok` tinyint NOT NULL, `checked` datetime NOT NULL, PRIMARY KEY (`domain`)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+CREATE TABLE IF NOT EXISTS `#__echfam_state` (`name` varchar(50) NOT NULL, `value` int NOT NULL, PRIMARY KEY (`name`)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;

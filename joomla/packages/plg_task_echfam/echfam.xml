@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="plugin" group="task" method="upgrade">
+  <name>plg_task_echfam</name><version>1.0.0</version><creationDate>2026-12-27</creationDate><author>Hekla Terriol</author><license>GPL-2.0-or-later</license>
+  <description>PLG_TASK_ECHFAM_DESC</description>
+  <namespace path="src">Heklaterriol\Plugin\Task\Echfam</namespace>
+  <files><folder plugin="echfam">services</folder><folder>src</folder><folder>language</folder></files>
+</extension>
