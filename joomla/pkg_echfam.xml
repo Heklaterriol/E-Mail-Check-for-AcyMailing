@@ -3,7 +3,7 @@
   <name>E-Mail Check for AcyMailing</name><packagename>echfam</packagename><version>1.0.0</version><creationDate>2026-12-27</creationDate>
   <author>Hekla Terriol</author><license>GPL-2.0-or-later</license><scriptfile>script.php</scriptfile>
   <updateservers>
-    <server type="extension" priority="1" name="E-Mail Check for AcyMailing">https://raw.githubusercontent.com/Heklaterriol/email-check-for-acymailing/main/update.xml</server>
+    <server type="extension" priority="1" name="E-Mail Check for AcyMailing">https://raw.githubusercontent.com/Heklaterriol/E-Mail-Check-for-AcyMailing/refs/heads/main/update.xml</server>
   </updateservers>
   <blockChildUninstall>true</blockChildUninstall>
   <files folder="packages">
