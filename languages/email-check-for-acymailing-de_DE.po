@@ -1,0 +1,273 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: de_DE\n"
+
+msgid "Rates AcyMailing subscribers for suspicious e-mail addresses. Delete, deactivate or mark them as safe."
+msgstr "Bewertet AcyMailing-Abonnenten nach verdächtigen E-Mail-Adressen. Löschen, deaktivieren oder als unbedenklich markieren."
+
+msgid "Nothing selected."
+msgstr "Nichts ausgewählt."
+
+msgid "Mark removed from %d entries."
+msgstr "Markierung entfernt für %d Einträge."
+
+msgid "%d entries marked as safe."
+msgstr "%d Einträge als unbedenklich markiert."
+
+msgid "%d subscribers deactivated."
+msgstr "%d Abonnenten deaktiviert."
+
+msgid "%d subscribers deleted."
+msgstr "%d Abonnenten gelöscht."
+
+msgid "%d subscribers could not be deleted, the others were removed."
+msgstr "%d Abonnenten konnten nicht gelöscht werden, die übrigen wurden entfernt."
+
+msgid "%d entries have changed since the scan and were not processed. Please scan again."
+msgstr "%d Einträge haben sich seit der Prüfung geändert und wurden nicht bearbeitet. Bitte neu prüfen."
+
+msgid "AcyMailing could not be loaded, nothing was changed."
+msgstr "AcyMailing konnte nicht geladen werden, nichts geändert."
+
+msgid "%d suspicious entries could not be saved and are missing from the list."
+msgstr "%d verdächtige Einträge konnten nicht gespeichert werden und fehlen in der Liste."
+
+msgid "Settings saved. Please scan again."
+msgstr "Einstellungen gespeichert. Bitte neu prüfen."
+
+msgid "Invalid syntax"
+msgstr "Ungültige Syntax"
+
+msgid "Domain does not accept e-mail"
+msgstr "Domain nimmt keine E-Mails an"
+
+msgid "Link in name"
+msgstr "Link im Namen"
+
+msgid "Disposable domain"
+msgstr "Wegwerf-Domain"
+
+msgid "Typo? Meant %s"
+msgstr "Tippfehler? Gemeint %s"
+
+msgid "Bounce recorded"
+msgstr "Bounce erfasst"
+
+msgid "Unusually many dots"
+msgstr "Auffällig viele Punkte"
+
+msgid "Long consonant sequence"
+msgstr "Lange Konsonantenfolge"
+
+msgid "Hardly any vowels"
+msgstr "Kaum Vokale"
+
+msgid "Many digits"
+msgstr "Viele Ziffern"
+
+msgid "Role address"
+msgstr "Rollenadresse"
+
+msgid "Name looks random"
+msgstr "Name wirkt zufällig"
+
+msgid "Not confirmed"
+msgstr "Nicht bestätigt"
+
+msgid "E-mail check"
+msgstr "E-Mail-Check"
+
+msgid "E-Mail Check for AcyMailing"
+msgstr "E-Mail-Check für AcyMailing"
+
+msgid "Permission denied"
+msgstr "Keine Berechtigung"
+
+msgid "Database error:"
+msgstr "Datenbankfehler:"
+
+msgid "AcyMailing table not found."
+msgstr "AcyMailing-Tabelle nicht gefunden."
+
+msgid "Suspicious"
+msgstr "Verdächtig"
+
+msgid "Safe"
+msgstr "Unbedenklich"
+
+msgid "Settings"
+msgstr "Einstellungen"
+
+msgid "Threshold (1–100)"
+msgstr "Schwellenwert (1–100)"
+
+msgid "Additional disposable domains"
+msgstr "Zusätzliche Wegwerf-Domains"
+
+msgid "Exceptions (addresses or domains)"
+msgstr "Ausnahmen (Adressen oder Domains)"
+
+msgid "Save"
+msgstr "Speichern"
+
+msgid "Start scan"
+msgstr "Prüfung starten"
+
+msgid "Entries: %d"
+msgstr "Einträge: %d"
+
+msgid "E-mail"
+msgstr "E-Mail"
+
+msgid "Marked on"
+msgstr "Markiert am"
+
+msgid "Name"
+msgstr "Name"
+
+msgid "Score"
+msgstr "Punkte"
+
+msgid "Reasons"
+msgstr "Gründe"
+
+msgid "Remove mark"
+msgstr "Markierung entfernen"
+
+msgid "Mark as safe"
+msgstr "Unbedenklich"
+
+msgid "Deactivate selected?"
+msgstr "Ausgewählte deaktivieren?"
+
+msgid "Permanently delete selected?"
+msgstr "Ausgewählte endgültig löschen?"
+
+msgid "Deactivate"
+msgstr "Deaktivieren"
+
+msgid "Delete"
+msgstr "Löschen"
+
+msgid "%d checked …"
+msgstr "%d geprüft …"
+
+msgid "Error:"
+msgstr "Fehler:"
+
+msgid "Please enter a valid name."
+msgstr "Bitte gib einen gültigen Namen ein."
+
+msgid "Please enter a valid e-mail address."
+msgstr "Bitte gib eine gültige E-Mail-Adresse ein."
+
+msgid "The scheduled scan found %d suspicious subscribers."
+msgstr "Die geplante Prüfung hat %d verdächtige Abonnenten gefunden."
+
+msgid "Rules"
+msgstr "Regeln"
+
+msgid "Blocked addresses, domains or endings such as .ru"
+msgstr "Gesperrte Adressen, Domains oder Endungen wie .ru"
+
+msgid "Forbidden words in names (comma separated)"
+msgstr "Verbotene Wörter in Namen (durch Komma getrennt)"
+
+msgid "Maximum name length (0 = no limit)"
+msgstr "Maximale Namenslänge (0 = keine Grenze)"
+
+msgid "Protection at signup"
+msgstr "Schutz bei der Anmeldung"
+
+msgid "Check new AcyMailing subscribers"
+msgstr "Neue AcyMailing-Abonnenten prüfen"
+
+msgid "Check WordPress and WooCommerce registrations"
+msgstr "WordPress- und WooCommerce-Registrierungen prüfen"
+
+msgid "Scheduled scan and log"
+msgstr "Geplante Prüfung und Protokoll"
+
+msgid "Scan automatically"
+msgstr "Automatisch prüfen"
+
+msgid "Off"
+msgstr "Aus"
+
+msgid "Weekly"
+msgstr "Wöchentlich"
+
+msgid "Monthly"
+msgstr "Monatlich"
+
+msgid "Send an e-mail to the administrator when something is found"
+msgstr "E-Mail an den Administrator, wenn etwas gefunden wird"
+
+msgid "Keep log entries for this many days"
+msgstr "Protokoll so viele Tage aufbewahren"
+
+msgid "Test"
+msgstr "Testen"
+
+msgid "Score: %d"
+msgstr "Punkte: %d"
+
+msgid "would be listed as suspicious"
+msgstr "würde als verdächtig aufgelistet"
+
+msgid "would not be listed"
+msgstr "würde nicht aufgelistet"
+
+msgid "Signup blocked"
+msgstr "Anmeldung blockiert"
+
+msgid "Deleted"
+msgstr "Gelöscht"
+
+msgid "Deactivated"
+msgstr "Deaktiviert"
+
+msgid "Marked as safe"
+msgstr "Als unbedenklich markiert"
+
+msgid "Mark removed"
+msgstr "Markierung entfernt"
+
+msgid "The latest 500 entries"
+msgstr "Die letzten 500 Einträge"
+
+msgid "Date"
+msgstr "Datum"
+
+msgid "Action"
+msgstr "Aktion"
+
+msgid "Single test"
+msgstr "Einzeltest"
+
+msgid "Log"
+msgstr "Protokoll"
+
+msgid "Blocked by your list"
+msgstr "Auf deiner Sperrliste"
+
+msgid "Forbidden word in name: %s"
+msgstr "Verbotenes Wort im Namen: %s"
+
+msgid "Name too long"
+msgstr "Name zu lang"
+
+msgid "Active"
+msgstr "Aktiviert"
+
+msgid "Confirmed"
+msgstr "Bestätigt"
+
+msgid "Registered on"
+msgstr "Registriert am"
+
+msgid "Yes"
+msgstr "Ja"
+
+msgid "No"
+msgstr "Nein"
+
