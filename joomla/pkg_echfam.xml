@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="package" method="upgrade">
+  <name>E-Mail Check for AcyMailing</name><packagename>echfam</packagename><version>1.0.0</version><creationDate>2026-12-27</creationDate>
+  <author>Hekla Terriol</author><license>GPL-2.0-or-later</license><scriptfile>script.php</scriptfile>
+  <updateservers>
+    <server type="extension" priority="1" name="E-Mail Check for AcyMailing">https://raw.githubusercontent.com/Heklaterriol/email-check-for-acymailing/main/update.xml</server>
+  </updateservers>
+  <blockChildUninstall>true</blockChildUninstall>
+  <files folder="packages">
+    <file type="component" id="com_echfam">com_echfam.zip</file>
+    <file type="plugin" group="system" id="echfam">plg_system_echfam.zip</file>
+    <file type="plugin" group="task" id="echfam">plg_task_echfam.zip</file>
+  </files>
+</extension>
