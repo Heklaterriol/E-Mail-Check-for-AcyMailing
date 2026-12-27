@@ -1,7 +1,7 @@
 msgid ""
 msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: de_DE\n"
 
-msgid "Rates AcyMailing subscribers for suspicious e-mail addresses. Delete, deactivate or mark them as safe."
+msgid "Rates AcyMailing subscribers for suspicious email addresses. Delete, deactivate or mark them as safe."
 msgstr "Bewertet AcyMailing-Abonnenten nach verdächtigen E-Mail-Adressen. Löschen, deaktivieren oder als unbedenklich markieren."
 
 msgid "Nothing selected."
@@ -37,7 +37,7 @@ msgstr "Einstellungen gespeichert. Bitte neu prüfen."
 msgid "Invalid syntax"
 msgstr "Ungültige Syntax"
 
-msgid "Domain does not accept e-mail"
+msgid "Domain does not accept email"
 msgstr "Domain nimmt keine E-Mails an"
 
 msgid "Link in name"
@@ -73,10 +73,10 @@ msgstr "Name wirkt zufällig"
 msgid "Not confirmed"
 msgstr "Nicht bestätigt"
 
-msgid "E-mail check"
+msgid "Email check"
 msgstr "E-Mail-Check"
 
-msgid "E-Mail Check for AcyMailing"
+msgid "Email Check for AcyMailing"
 msgstr "E-Mail-Check für AcyMailing"
 
 msgid "Permission denied"
@@ -115,7 +115,7 @@ msgstr "Prüfung starten"
 msgid "Entries: %d"
 msgstr "Einträge: %d"
 
-msgid "E-mail"
+msgid "Email"
 msgstr "E-Mail"
 
 msgid "Marked on"
@@ -157,7 +157,7 @@ msgstr "Fehler:"
 msgid "Please enter a valid name."
 msgstr "Bitte gib einen gültigen Namen ein."
 
-msgid "Please enter a valid e-mail address."
+msgid "Please enter a valid email address."
 msgstr "Bitte gib eine gültige E-Mail-Adresse ein."
 
 msgid "The scheduled scan found %d suspicious subscribers."
@@ -199,7 +199,7 @@ msgstr "Wöchentlich"
 msgid "Monthly"
 msgstr "Monatlich"
 
-msgid "Send an e-mail to the administrator when something is found"
+msgid "Send an email to the administrator when something is found"
 msgstr "E-Mail an den Administrator, wenn etwas gefunden wird"
 
 msgid "Keep log entries for this many days"

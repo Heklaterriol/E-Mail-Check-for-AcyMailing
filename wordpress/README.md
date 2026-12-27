@@ -1,6 +1,6 @@
-# E-Mail Check for AcyMailing
+# Email Check for AcyMailing
 
-A WordPress plugin that finds suspicious AcyMailing subscribers and can reject obvious junk at signup. It uses no paid service and never sends subscriber data to a verification provider. Only DNS lookups for e-mail domains are made.
+A WordPress plugin that finds suspicious AcyMailing subscribers and can reject obvious junk at signup. It uses no paid service and never sends subscriber data to a verification provider. Only DNS lookups for email domains are made.
 
 ## Requirements
 
@@ -14,11 +14,11 @@ A WordPress plugin that finds suspicious AcyMailing subscribers and can reject o
 1. Back up your database.
 2. Go to **Plugins > Add New > Upload Plugin** and upload `email-check-for-acymailing.zip`.
 3. Activate the plugin.
-4. Open **Tools > E-Mail Check for AcyMailing**.
+4. Open **Tools > Email Check for AcyMailing**.
 
 ## Usage
 
-Click **Start scan**. Subscribers whose score reaches the threshold (default 40) are listed with name, activation and confirmation status, registration date and the reasons. The e-mail address links to the subscriber in AcyMailing (new tab). Keep the page open until the scan has finished. Each new scan rebuilds the list.
+Click **Start scan**. Subscribers whose score reaches the threshold (default 40) are listed with name, activation and confirmation status, registration date and the reasons. The email address links to the subscriber in AcyMailing (new tab). Keep the page open until the scan has finished. Each new scan rebuilds the list.
 
 Select entries and choose:
 
@@ -37,7 +37,7 @@ The score is capped at 100.
 | Check | Points |
 |---|---|
 | Invalid syntax | 100, no further checks |
-| Domain accepts no e-mail (no MX, A or AAAA record, or null MX) | 100, no further checks |
+| Domain accepts no email (no MX, A or AAAA record, or null MX) | 100, no further checks |
 | Matches your blocklist, forbidden name word or maximum name length | 100 |
 | Disposable domain or subdomain of one | 60 |
 | Link in name | 60 |
@@ -61,10 +61,10 @@ If a subscriber has clicked a link, the pattern checks (dots, consonants, vowels
 - Additional disposable domains
 - Forbidden words in names, maximum name length
 - Signup protection for AcyMailing, and for WordPress/WooCommerce registrations (both off by default)
-- Scheduled scan: off, weekly or monthly, with optional e-mail to the administrator
+- Scheduled scan: off, weekly or monthly, with optional email to the administrator
 - Log retention in days (default 90)
 
-Signup protection rejects only clear cases: invalid syntax, domain without e-mail, disposable domain, link in name and your own rules. Logged-in administrators are not checked in AcyMailing. For WordPress registrations the username is checked as the name.
+Signup protection rejects only clear cases: invalid syntax, domain without email, disposable domain, link in name and your own rules. Logged-in administrators are not checked in AcyMailing. For WordPress registrations the username is checked as the name.
 
 Scheduled scans never deactivate or delete anyone. They rely on WP-Cron.
 
@@ -76,7 +76,7 @@ Scheduled scans never deactivate or delete anyone. They rely on WP-Cron.
 
 ## Privacy and data
 
-The plugin stores e-mail addresses (and names in the result list) in its own tables: `echfam_results`, `echfam_whitelist` and `echfam_log`. Result and safe entries of deleted or changed subscribers are removed by a daily cleanup. Log entries are kept for the configured period, even if the subscriber has been deleted. Deleting the plugin removes its tables and settings.
+The plugin stores email addresses (and names in the result list) in its own tables: `echfam_results`, `echfam_whitelist` and `echfam_log`. Result and safe entries of deleted or changed subscribers are removed by a daily cleanup. Log entries are kept for the configured period, even if the subscriber has been deleted. Deleting the plugin removes its tables and settings.
 
 ## Languages
 

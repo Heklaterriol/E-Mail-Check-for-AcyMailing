@@ -22,7 +22,7 @@ if (class_exists('Echfam_Acym_Base')) {
             parent::__construct();
             $this->cms = 'all';
             $this->installed = true;
-            $this->pluginDescription->name = 'E-Mail Check for AcyMailing';
+            $this->pluginDescription->name = 'Email Check for AcyMailing';
             $this->pluginDescription->category = 'Subscribers';
             $this->pluginDescription->description = 'Checks new subscribers.';
         }

@@ -1,7 +1,7 @@
 <?php
 /**
- * Plugin Name: E-Mail Check for AcyMailing
- * Description: Rates AcyMailing subscribers for suspicious e-mail addresses. Delete, deactivate or mark them as safe.
+ * Plugin Name: Email Check for AcyMailing
+ * Description: Rates AcyMailing subscribers for suspicious email addresses. Delete, deactivate or mark them as safe.
  * Text Domain: email-check-for-acymailing
  * Domain Path: /languages
  * Version: 1.0.0
@@ -66,7 +66,7 @@ final class Echfam_Plugin
         }
         $labels = [
             'syntax' => __('Invalid syntax', 'email-check-for-acymailing'),
-            'nomail' => __('Domain does not accept e-mail', 'email-check-for-acymailing'),
+            'nomail' => __('Domain does not accept email', 'email-check-for-acymailing'),
             'link' => __('Link in name', 'email-check-for-acymailing'),
             'disposable' => __('Disposable domain', 'email-check-for-acymailing'),
             /* translators: %s: name of a domain or word */
@@ -131,7 +131,7 @@ final class Echfam_Plugin
         add_filter('registration_errors', [__CLASS__, 'check_wp_registration'], 10, 3);
         add_filter('woocommerce_registration_errors', [__CLASS__, 'check_wp_registration'], 10, 3);
         add_action('admin_menu', function () {
-            add_management_page(__('E-mail check', 'email-check-for-acymailing'), __('E-Mail Check for AcyMailing', 'email-check-for-acymailing'), 'manage_options', self::SLUG, [__CLASS__, 'page']);
+            add_management_page(__('Email check', 'email-check-for-acymailing'), __('Email Check for AcyMailing', 'email-check-for-acymailing'), 'manage_options', self::SLUG, [__CLASS__, 'page']);
         });
         add_action('wp_ajax_echfam_scan', [__CLASS__, 'ajax_scan']);
         add_action('admin_enqueue_scripts', [__CLASS__, 'assets']);
@@ -443,7 +443,7 @@ final class Echfam_Plugin
         self::log('blocked', $email, wp_json_encode($hits));
         return in_array($hits[0][0], ['link', 'nameword', 'namelen'], true)
             ? __('Please enter a valid name.', 'email-check-for-acymailing')
-            : __('Please enter a valid e-mail address.', 'email-check-for-acymailing');
+            : __('Please enter a valid email address.', 'email-check-for-acymailing');
     }
 
     public static function check_wp_registration($errors, $login, $email)
@@ -515,7 +515,7 @@ final class Echfam_Plugin
         if ($total && self::settings()['notify']) {
             wp_mail(
                 get_option('admin_email'),
-                __('E-Mail Check for AcyMailing', 'email-check-for-acymailing'),
+                __('Email Check for AcyMailing', 'email-check-for-acymailing'),
                 /* translators: %d: a number */
                 sprintf(__('The scheduled scan found %d suspicious subscribers.', 'email-check-for-acymailing'), $total)
                     . "\n\n" . admin_url('tools.php?page=' . self::SLUG)
@@ -753,7 +753,7 @@ final class Echfam_Plugin
             echo '<div class="notice notice-error"><p>' . esc_html($error) . '</p></div>';
         }
         $tab = isset($_GET['tab']) ? sanitize_key($_GET['tab']) : 'results';
-        echo '<div class="wrap"><h1>' . esc_html__('E-Mail Check for AcyMailing', 'email-check-for-acymailing') . '</h1>';
+        echo '<div class="wrap"><h1>' . esc_html__('Email Check for AcyMailing', 'email-check-for-acymailing') . '</h1>';
         $code = isset($_GET['msg']) ? sanitize_key($_GET['msg']) : '';
         if (isset(self::messages()[$code])) {
             echo '<div class="notice notice-info"><p>' . esc_html(sprintf(self::messages()[$code], absint($_GET['n'] ?? 0))) . '</p></div>';
@@ -809,7 +809,7 @@ final class Echfam_Plugin
             echo '<option value="' . esc_attr($value) . '" ' . selected($s['schedule'], $value, false) . '>' . esc_html($label) . '</option>';
         }
         echo '</select></label></p>';
-        $box('notify', __('Send an e-mail to the administrator when something is found', 'email-check-for-acymailing'));
+        $box('notify', __('Send an email to the administrator when something is found', 'email-check-for-acymailing'));
         $number('logdays', __('Keep log entries for this many days', 'email-check-for-acymailing'));
         submit_button(__('Save', 'email-check-for-acymailing'));
         echo '</form>';
@@ -826,7 +826,7 @@ final class Echfam_Plugin
         }
         echo '<form method="post">';
         wp_nonce_field('echfam_test');
-        echo '<p><label>' . esc_html(__('E-mail', 'email-check-for-acymailing')) . '<br><input type="text" class="regular-text" name="echfam_email" value="' . esc_attr($email) . '" required></label></p>';
+        echo '<p><label>' . esc_html(__('Email', 'email-check-for-acymailing')) . '<br><input type="text" class="regular-text" name="echfam_email" value="' . esc_attr($email) . '" required></label></p>';
         echo '<p><label>' . esc_html(__('Name', 'email-check-for-acymailing')) . '<br><input type="text" class="regular-text" name="echfam_name" value="' . esc_attr($name) . '"></label></p>';
         submit_button(__('Test', 'email-check-for-acymailing'));
         echo '</form>';
@@ -851,7 +851,7 @@ final class Echfam_Plugin
             'safe' => __('Marked as safe', 'email-check-for-acymailing'), 'unmarked' => __('Mark removed', 'email-check-for-acymailing'),
         ];
         echo '<p>' . esc_html(__('The latest 500 entries', 'email-check-for-acymailing')) . '</p><table class="widefat striped"><thead><tr><th>'
-            . esc_html(__('Date', 'email-check-for-acymailing')) . '</th><th>' . esc_html(__('Action', 'email-check-for-acymailing')) . '</th><th>' . esc_html(__('E-mail', 'email-check-for-acymailing')) . '</th><th>'
+            . esc_html(__('Date', 'email-check-for-acymailing')) . '</th><th>' . esc_html(__('Action', 'email-check-for-acymailing')) . '</th><th>' . esc_html(__('Email', 'email-check-for-acymailing')) . '</th><th>'
             . esc_html(__('Reasons', 'email-check-for-acymailing')) . '</th></tr></thead><tbody>';
         foreach ($rows as $row) {
             echo '<tr><td>' . esc_html(get_date_from_gmt($row->created)) . '</td><td>' . esc_html($actions[$row->action] ?? $row->action)
@@ -931,7 +931,7 @@ final class Echfam_Plugin
         echo '<p>' . esc_html(sprintf(__('Entries: %d', 'email-check-for-acymailing'), $total)) . '</p>';
         echo '<form id="echfam-list" method="post" action="' . esc_url(admin_url('admin-post.php')) . '"><input type="hidden" name="action" value="echfam_action">';
         wp_nonce_field('echfam_action');
-        echo '<table class="widefat striped"><thead><tr><td class="check-column"><input type="checkbox"></td><th>' . esc_html__('E-mail', 'email-check-for-acymailing') . '</th>';
+        echo '<table class="widefat striped"><thead><tr><td class="check-column"><input type="checkbox"></td><th>' . esc_html__('Email', 'email-check-for-acymailing') . '</th>';
         echo '<th>' . esc_html__('Name', 'email-check-for-acymailing') . '</th><th>' . esc_html__('Active', 'email-check-for-acymailing') . '</th><th>'
             . esc_html__('Confirmed', 'email-check-for-acymailing') . '</th><th>' . esc_html__('Registered on', 'email-check-for-acymailing') . '</th>';
         echo $safe
